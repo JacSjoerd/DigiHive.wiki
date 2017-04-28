@@ -1,0 +1,6 @@
+Welcome to the DigiHive wiki!
+
+Wishlist:
+* CO2 sensor ([MG811](https://nl.aliexpress.com/item/MG811-co2-carbon-dioxide-sensor-module-NEW-Original-MG811-CO2-Carbon-dioxide-sensor/32335484380.html?isOrigTitle=true))
+* CO sensor ([CCS811](https://nl.aliexpress.com/item/CJMCU-811-CCS811-Carbon-Monoxide-CO-VOCs-Air-Quality-Numerical-Gas-Sensors/32765850911.html?isOrigTitle=true00))
+* Bio Metric sensor ([MAC30105](https://www.sparkfun.com/products/14045))
